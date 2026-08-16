@@ -1,0 +1,36 @@
+Question
+Consider the following game for a positive integer n.
+Initially, the numbers 1,2,..n are written on a board. In each move,
+two numbers are selected such that their difference is also present on 
+the board. This difference is then erased from the board. (For example,
+if the numbers 3,6,11,17 are written on the board, then 3 can be erased
+as 6-3=3, or 6 can be removed as 17-11=6 or 11 can be removed as 17-6=11.
+Find the largest n less than 100 such that there exist a way to have 
+single number left on the board.
+
+My solution:
+
+After any number of moves, if two numbers a,b remain on the board with 
+b > a, the difference b-a is strictly less than b. So the current maximum
+number can never be equal difference of two numbers (on the board), hence
+it can never be the number that gets erased. Since the numbers only ever
+leave the board, the maximum value never changes.
+
+So as in question {1,2,...n} was forced to have only one number remaining,
+then the number would be n itself.
+
+And lets say we have two numbers remaining, the last move will be b-a,
+and since we proved above that it cannot be b, we will be left with
+b-a=a -> b=2a.
+Since we know b=n (from above), the last two numbers must exactly be 
+{n/2,n} or we can say n must be even..
+
+Keep applying this reasosing one step above like checking for triples,
+so the state with 3 numbers left will be {n/4, n/2, n}, which 4 | n.
+If we keep going backer and backer we are only gona get higher power 
+of 2 dividng n, and this process only has no more space left if n is 
+power of 2. If n has odd factor, the process hits a non integer before
+reaching 1.
+
+Since the question asks for n<100, n=64 is the biggest power of 2 less
+than 100.
