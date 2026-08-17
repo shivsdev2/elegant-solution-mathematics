@@ -1,0 +1,25 @@
+Question
+
+Let a,b,c,d and e be positive integers with a+b+c+d+e = 2010 and let M be the 
+largest sum of a+b, b+c, c+d, d+e. What is the smallest value of M?
+
+Solution
+
+2010 = (a+b) + (c+d) + e
+
+We have 
+M >= a+b
+M >= c+d
+
+(a+b) + (c+d) <=2M
+
+And since d>=1 
+M >= d+1 >= e+1
+so e <= M-1
+
+2010 = (a+b) + (c+d) + e <= 2M+(M-1) = 3M-1 
+
+Since we want minimum M
+2010=3M-1
+
+M=671
