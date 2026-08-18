@@ -25,12 +25,12 @@ b-a=a -> b=2a.
 Since we know b=n (from above), the last two numbers must exactly be 
 {n/2,n} or we can say n must be even..
 
-Keep applying this reasosing one step above like checking for triples,
+Keep applying this reasoning one step above like checking for triples,
 so the state with 3 numbers left will be {n/4, n/2, n}, which 4 | n.
-If we keep going backer and backer we are only gona get higher power 
-of 2 dividng n, and this process only has no more space left if n is 
-power of 2. If n has odd factor, the process hits a non integer before
-reaching 1.
+If we keep going backer and backer we are only going to get get higher
+power of 2 dividing n, and this process only has no more space left 
+if n is power of 2. If n has odd factor, the process hits a non integer 
+before reaching 1.
 
 Since the question asks for n<100, n=64 is the biggest power of 2 less
 than 100.
